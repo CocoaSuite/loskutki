@@ -1,0 +1,18 @@
+{
+  "name": "Лоскутки",
+  "short_name": "Лоскутки",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8dfce",
+  "theme_color": "#e8dfce",
+  "icons": [
+    {
+      "src": "./app-icon.jpg",
+      "sizes": "180x180",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
